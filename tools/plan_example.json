@@ -1,0 +1,15 @@
+{
+  "output": "output/example_reel.mp4",
+  "fit": "blur",
+  "color": "warm",
+  "music": {"file": "music/track.mp3", "start": 12.5, "volume": 0.9},
+  "original_audio": 0.2,
+  "fade": 0.3,
+  "clips": [
+    {"src": "raw/travel/cave_01.mp4", "in": 3.2, "out": 5.0, "speed": 1.0,
+     "text": "Пещера на высоте 2000 м", "text_pos": "top"},
+    {"src": "raw/travel/road_02.mp4", "in": 10.0, "out": 12.0, "speed": 2.0, "crop_x": 0.3},
+    {"src": "raw/travel/peak_03.mp4", "in": 1.0, "out": 3.0, "speed": 0.5,
+     "text": "Сохрани маршрут", "text_pos": "bottom"}
+  ]
+}

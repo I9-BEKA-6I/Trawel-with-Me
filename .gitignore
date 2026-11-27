@@ -1,0 +1,15 @@
+# Тяжёлые медиа не коммитим (храним в Google Drive / Git LFS)
+*.mp4
+*.mov
+*.MOV
+*.MP4
+*.mkv
+*.m4a
+*.wav
+*.mp3
+*.insv
+*.lrv
+# Промежуточные файлы
+**/_analysis/**/frames/
+output/_tmp/
+__pycache__/
